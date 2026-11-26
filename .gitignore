@@ -1,0 +1,7 @@
+.env
+*.csv
+test_temporario.py
+__pycache__/
+logs/
+logs
+*.json
